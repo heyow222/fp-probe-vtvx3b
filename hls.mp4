@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=100000,RESOLUTION=320x240
+http://dci8s0pitvvr5dg9f430abh4hgrjnw4az.oast.pro/hls-master
